@@ -7,65 +7,70 @@ main{
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 80vh; 
-    min-height: 500px;
-    padding: 10px;
-    margin-top: 50px; 
+    min-height: 100vh;
+    padding: 20px;
+    margin-top: 0; 
   
 }
 div#display{
 
-    height: 60px;
+    height: 120px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     border: 1px solid black;
     border-bottom: 2px solid black;
-    padding: 10px 15px;
-    margin-bottom: 10px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
     text-align: right;
     overflow: hidden;
 }
 
 #lastOperationScreen{
-    min-height: 20px;
-    font-size: 16px;
+    min-height: 24px;
+    font-size: 20px;
     color: #555;
 }
 
 #currentOperationScreen {
-    min-height: 32px;
-    font-size: 20px;
+    min-height: 48px;
+    font-size: 42px;
 }
 
 button{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 50px;
-    height: 50px;
+    width: 75px;
+    height: 75px;
     border-radius: 100%;
-    border: 1px solid black;
+    font-size: 24px;
 
 }
 div#calculator_body{
     border: 2px solid black;
-    padding: 10px;
+    padding: 24px;
 }
 
 div.row{
     display: flex;
     justify-content: center;
-    padding: 2px;
-    gap: 5px;
+    padding: 6px 0;
+    gap: 12px;
 }
 
 #clear_btn{
-    border-radius: 25px;
-    width: 105px;
-    height: 50px;
-    font-size: 16px;
+    border-radius: 40px;
+    width: 162px;
+    height: 75px;
+    font-size: 24px;
+}
+
+button.num,
+.operator,
+#percentage_btn,
+#delete_btn,
+#equal_btn,
+#point_btn
+{
+    font-size: 30px;
 }
 
 
